@@ -8,6 +8,10 @@
 
 <br/>
 
+**M.Sc. Robotic Systems Engineering, RWTH Aachen**
+
+<br/>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akashnaokar)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/akashnaokar)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naokar_akash@outlook.com)
@@ -18,26 +22,11 @@
 
 ### 🧠 About Me
 
-AI Robotics Engineer with an **M.Sc. in Robotic Systems Engineering** from **RWTH Aachen University**.
-
-I build end-to-end robot learning systems — from **teleoperation data collection** and **multi-sensor integration** to **policy training** and **deployment on real hardware**.
+AI Robotics Engineer building end-to-end robot learning systems — from **teleoperation data collection** and **multi-sensor integration** to **policy training** and **deployment on real hardware**.
 
 - Currently at **Vorwerk**, developing manipulation systems using **VLA policies**, **ROS 2**, and **NVIDIA Isaac Sim**
 - Master thesis on **Hybrid Imitation + Reinforcement Learning** for bimanual deformable object manipulation
 - Passionate about **sim-to-real transfer**, **distributed robotics**, and **scalable MLOps for robotics**
-
-
----
-
-### 💼 Experience
-
-| Period | Role | Organization |
-|--------|------|-------------|
-| **Aug 2025 – Present** | AI Robotics Engineer | **Vorwerk Elektrowerke** — End-to-end robot learning pipeline, VLA policy training, distributed Zenoh/ROS 2 systems, AWS MLOps |
-| **Mar – Aug 2025** | Master Thesis | **Vorwerk** — Hybrid IL+RL for bimanual deformable object manipulation, dual-arm coordination, Isaac Sim environments |
-| **Aug 2024 – Feb 2025** | Working Student – Robotics Sim | **Vorwerk** — 6-DOF arm setup in Isaac Sim, IK-based manipulation, synthetic data generation |
-| **Jan – Dec 2023** | Working Student – Business Analyst | **FEV Consulting** — Cost analysis tools for automotive assembly, EV drivetrain benchmarking |
-| **Jul 2019 – Jul 2021** | Mechanical Design Engineer | **Wipro PARI** — Automation equipment, robotic grippers & conveyor systems for engine assembly |
 
 ---
 
@@ -131,12 +120,19 @@ I build end-to-end robot learning systems — from **teleoperation data collecti
 
 ---
 
-### 🎓 Education
+<details>
+<summary><b>💼 Experience</b></summary>
+<br/>
 
-| Degree | Institution | Year |
-|--------|-------------|------|
-| **M.Sc. Robotic Systems Engineering** | RWTH Aachen University | 2025 |
-| **B.Eng. Mechanical Engineering** | University of Pune | 2019 |
+| Period | Role | Organization |
+|--------|------|-------------|
+| **Aug 2025 – Present** | AI Robotics Engineer | **Vorwerk Elektrowerke** — End-to-end robot learning pipeline, VLA policy training, distributed Zenoh/ROS 2 systems, AWS MLOps |
+| **Mar – Aug 2025** | Master Thesis | **Vorwerk** — Hybrid IL+RL for bimanual deformable object manipulation, dual-arm coordination, Isaac Sim environments |
+| **Aug 2024 – Feb 2025** | Working Student – Robotics Sim | **Vorwerk** — 6-DOF arm setup in Isaac Sim, IK-based manipulation, synthetic data generation |
+| **Jan – Dec 2023** | Working Student – Business Analyst | **FEV Consulting** — Cost analysis tools for automotive assembly, EV drivetrain benchmarking |
+| **Jul 2019 – Jul 2021** | Mechanical Design Engineer | **Wipro PARI** — Automation equipment, robotic grippers & conveyor systems for engine assembly |
+
+</details>
 
 ---
 
