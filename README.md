@@ -1,87 +1,88 @@
-<h1 align="center">Hi 👋, I'm Akash Naokar</h1>
-<h3 align="center">👨‍💻 Robotic Systems Engineering Master's student at RWTH Aachen <br/> 🔬 Skilled in Python, PyTorch, TensorFlow, Keras, NumPy, SciPy, OpenCV and Matplotlib for machine learning and computer vision projects.</h3>
-<br/>
+<div align="center">
 
-<img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/2366b34bb903c09617990fb5fff4622f3e941349e846ddb7e73df872a9d21233/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966"/>
+# Akash Naokar
 
-- 🚀 Currently working on my Master’s thesis focused on developing a bimanual robotic system for object manipulation using 6DOF arms, ROS 2, and NVIDIA Isaac Sim. Integrating imitation learning, reinforcement learning, RGB-D perception, motion planning, and real-time control. Also contributed to setting up the complete robotic system, implementing TCP/IP communication, developing Python-based control scripts using API, and generating synthetic datasets for ML applications. Additional background in industrial automation, machine design, and workflow optimization.
+**AI Robotics Engineer**
 
-- 📫 How to reach me **naokar_akash@outlook.com**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akashnaokar)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/akashnaokar)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naokar_akash@outlook.com)
 
-- 📄 Know about my experiences [here](https://www.linkedin.com/in/akashnaokar/)
+</div>
 
-- ⚡ Fun fact **I'm a history buff diving deep into history and the thrilling world of geopolitics.**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/akashnaokar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="akashnaokar" height="30" width="40" /></a>
-</p>
+### About Me
 
-<h3 align="left">Languages and Tools:</h3>
+AI Robotics Engineer with an M.Sc. in Robotic Systems Engineering from RWTH Aachen. I build end-to-end robot learning pipelines — from teleoperation data collection to policy deployment on real hardware. My work sits at the intersection of **robot learning**, **computer vision**, and **sim-to-real transfer**.
 
+Currently at **Vorwerk**, developing manipulation systems using transformer-based visuomotor and Vision-Language-Action (VLA) policies with ROS 2, NVIDIA Isaac Sim, and AWS infrastructure.
 
-<p align="left">
-  <!-- Languages & Frameworks -->
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/>
-  </a>
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/>
-  </a>
+---
 
-  <!-- ML & CV -->
-  <a href="https://opencv.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/>
-  </a>
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/>
-  </a>
-  <a href="https://matplotlib.org/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" alt="matplotlib" width="40" height="40"/>
-  </a>
-  <a href="https://www.intelrealsense.com/" target="_blank" rel="noreferrer">
-    <img src="https://avatars.githubusercontent.com/u/14095512?v=4" alt="intel_realsense" width="70" height="40"/>
-  </a>
+### What I Work On
 
-  <!-- Robotics & Simulation -->
-  <a href="https://www.ros.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/ros/ros-ar21~bgwhite.svg" alt="ROS2" width="70" height="40"/>
-  </a>
-  <a href="https://moveit.ros.org/" target="_blank" rel="noreferrer">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXiuyyW0EgFTpD4aogt6KNz2tdh75Q3sw4yw&s" alt="MoveIt" width="70" height="40"/>
-  </a>
-  <a href="https://developer.nvidia.com/isaac-sim" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/nvidia/nvidia-ar21~bgwhite.svg" alt="Nvidia_Isaac_sim" width="70" height="40"/>
-  </a>
+- **Robot Learning** — Training & deploying VLA and visuomotor policies for real-world manipulation
+- **Perception Systems** — RGB-D pipelines, hand-eye calibration, point cloud processing
+- **Sim-to-Real** — High-fidelity Isaac Sim environments aligned with real hardware
+- **Distributed Robotics** — Low-latency Zenoh/ROS 2 pipelines connecting cameras, controllers & cloud AI
+- **MLOps for Robotics** — DVC on AWS S3, experiment tracking, reproducible training workflows
 
-  <!-- Tools & Platforms -->
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg" alt="docker" width="40" height="40"/>
-  </a>
-  <a href="https://ubuntu.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/ubuntu/ubuntu-icon.svg" alt="linux" width="40" height="40"/>
-  </a>
-  <a href="https://www.microsoft.com/en/microsoft-365/microsoft-office" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/microsoft-office-2013.svg" alt="ms_office" width="40" height="40"/>
-  </a>
+---
 
-  <!-- Database -->
-  <!-- <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a> -->
+### Tech Stack
 
-  <!-- CAD Software (no official icons publicly available, can add text or placeholders) -->
-  <a href="https://www.solidworks.com/" target="_blank" rel="noreferrer">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK-98QqCCFkbDNAvethCbhRUOFGjQrGgbcEA&s" alt="SolidWorks" width="110" height="40"/>
-  </a>
-  <a href="https://www.autodesk.com/in/products/autocad/overview" target="_blank" rel="noreferrer">
-    <img src="https://i.pinimg.com/736x/75/4e/1d/754e1d85a1e20bfa49a899d909a776e8.jpg" alt="AutoCad" width="70" height="40"/>
-  </a>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=akashnaokar&label=Profile%20views&color=0e75b6&style=flat" alt="akashnaokar" /> </p>
-<!-- <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=akashnaokar&" alt="akashnaokar" /></p> -->
+**Robot Learning & AI**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+
+**Perception & Vision**
+
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Open3D](https://img.shields.io/badge/Open3D-3DDC84?style=flat-square&logoColor=white)
+![Intel RealSense](https://img.shields.io/badge/Intel_RealSense-0071C5?style=flat-square&logo=intel&logoColor=white)
+
+**Robotics & Simulation**
+
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
+![Isaac Sim](https://img.shields.io/badge/NVIDIA_Isaac_Sim-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Zenoh](https://img.shields.io/badge/Zenoh-4A154B?style=flat-square&logoColor=white)
+
+**MLOps & Cloud**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![W&B](https://img.shields.io/badge/Weights_&_Biases-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=black)
+
+---
+
+### Featured Projects
+
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [**3D Box Pose Estimation**](https://github.com/akashnaokar/PoseEstimation) | Real-time 6D pose & dimension estimation from RGB-D for robotic pick-and-place | OpenCV, Open3D |
+| [**Carton Instance Segmentation**](https://github.com/akashnaokar/Stacked_Carton_Segmentation) | Mask R-CNN (ResNet-50) trained on stacked carton datasets with mAP evaluation | PyTorch, TensorBoard |
+| **Sim-to-Real Mobile Robots** | Feedback loop to synchronize simulated & real omnidirectional robots, minimizing trajectory error | ROS 2, Isaac Sim, OptiTrack |
+
+---
+
+### Education
+
+| Degree | Institution | Year |
+|--------|-------------|------|
+| **M.Sc. Robotic Systems Engineering** | RWTH Aachen University | 2025 |
+| **B.Eng. Mechanical Engineering** | University of Pune | 2019 |
+
+---
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=akashnaokar&color=blueviolet&style=flat-square)
+
+</div>
